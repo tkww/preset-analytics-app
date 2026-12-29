@@ -1,0 +1,11 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: preset-analytics-app
+  annotations:
+    github.com/project-slug: tkww/preset-analytics-app
+    contact/zone: data
+spec:
+  type: other
+  lifecycle: production
+  owner: data
